@@ -61,7 +61,7 @@ class StdStreamFilter(logging.Filter):
             return record.levelno > STDOUT_LEVEL
 
 
-LOGGING_CONFIG = {
+LOGGING_CONFIG = {  # noqa: B916
     "version": 1,
     "disable_existing_loggers": False,
     "filters": {
